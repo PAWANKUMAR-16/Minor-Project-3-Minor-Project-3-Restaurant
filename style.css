@@ -1,0 +1,167 @@
+/* --- Luxury Dark Theme Setup --- */
+:root {
+    --gold: #d4af37;
+    --dark: #0a0a0a;
+    --card-bg: #151515;
+    --text-light: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    transition: 0.4s ease;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--text-light);
+}
+
+/* --- Sticky Glass Navbar --- */
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 8%;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+}
+
+.nav-links { display: flex; list-style: none; }
+.nav-links a { text-decoration: none; color: white; margin-left: 25px; font-size: 0.9rem; }
+.nav-links a:hover { color: var(--gold); }
+
+/* --- Menu Interactivity --- */
+.menu-section { padding: 80px 8%; }
+
+.category-title {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin: 40px 0 20px;
+    border-bottom: 1px solid var(--gold);
+    display: inline-block;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* Interactive Card Styling */
+.menu-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 15px;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.15);
+    border-color: var(--gold);
+}
+
+.card-img img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+    border: 2px solid var(--gold);
+}
+
+.card-info h3 { color: var(--gold); font-size: 1.1rem; }
+.card-info p { font-size: 0.8rem; opacity: 0.7; }
+.price { color: var(--gold); font-weight: bold; margin-top: 5px; display: block; }
+
+/* --- Gallery Zoom --- */
+.gallery-grid { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+.gallery-item img { width: 300px; height: 200px; object-fit: cover; border-radius: 10px; }
+.gallery-item img:hover { transform: scale(1.05); cursor: pointer; }
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .menu-card { flex-direction: column; text-align: center; }
+    .card-img img { margin: 0 0 10px 0; }
+    .hero-text h1 { font-size: 2.5rem; }
+}
+/* --- Contact Section Styling --- */
+.contact-section {
+    padding: 80px 8%;
+    text-align: center;
+    background: #0f0f0f;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* Interactive Hover Effects */
+.contact-card {
+    background: #1a1a1a;
+    padding: 40px 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.4s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37; /* Gold border on hover */
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+}
+
+.contact-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.contact-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.contact-card p {
+    color: #e0e0e0;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Map Placeholder Styling */
+.map-container {
+    margin-top: 50px;
+    height: 300px;
+    background: #151515;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    border: 1px dashed #d4af37;
+    color: #d4af37;
+}
